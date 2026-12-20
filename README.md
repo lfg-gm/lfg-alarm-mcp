@@ -8,6 +8,8 @@ Give anything you care about an LFG link: a living link with a curiosity agent t
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=lfg-alarm&config=eyJ1cmwiOiJodHRwczovL21jcC5sZmcuZ20ifQ%3D%3D) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_LFG_Alarm-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=lfg-alarm&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.lfg.gm%22%7D)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lfg-gm-lfg-alarm-mcp-65e0f4e5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lfg-gm-lfg-alarm-mcp-65e0f4e5)
+
 - **Server:** `https://mcp.lfg.gm`
 - **Transport:** Streamable HTTP (remote; nothing to install)
 - **Sign-in:** OAuth. The first time, a page on lfg.gm opens; sign in with your LFG Alarm account and tap **Allow**. For tools without sign-in, use a personal key from the app's Settings as a `Bearer` header.
